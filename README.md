@@ -40,5 +40,5 @@ A responsive website showcasing my skills, projects, and professional informatio
 - **GitHub:** [SalimAnsari01](https://github.com/SalimAnsari01)
 - **Email:** salimansari862023@gmail.com
 
-⭐ Thank you for visiting my portfolio repository!
+Thank you for visiting my portfolio repository!
 
